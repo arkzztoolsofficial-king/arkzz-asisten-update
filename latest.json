@@ -1,20 +1,19 @@
 {
-  "versionCode": 23,
-  "versionName": "1.6.1",
-  "apkUrl": "https://github.com/arkzztoolsofficial-king/arkzz-asisten-update/releases/download/v1.6.1/arkzz-asisten-v1.6.1.apk",
+  "versionCode": 25,
+  "versionName": "2.0.2",
+  "apkUrl": "https://github.com/arkzztoolsofficial-king/arkzz-asisten-update/releases/download/v2.0.2/Arkzz-Asisten-v2.0.2.apk",
   "releaseNotes": [
-  "Tab PROFIL baru: nama chat, UID, status online, statistik game, dan pengaturan privasi",
-  "Avatar huruf pertama nama otomatis, dan nama chat sekarang diganti dari Edit Profile",
-  "Chat Semua HP menampilkan nama terbaru di setiap pesan",
-  "Chat 1 HP (DM): pilih teman dari daftar pengguna, lengkap dengan status online dan jumlah pesan belum dibaca",
-  "Alias kontak di DM dengan tombol pindah antara alias dan nama asli",
-  "Pesan DM bisa disalin, diedit, dan dihapus (untuk saya atau untuk semua)",
-  "Notifikasi khusus pesan DM",
-  "Tic Tac Toe Online: main berdua di dua HP, bisa buat room, gabung, undang pemain online, dan main ulang",
-  "Animasi baru di TTS MTK: angka muncul dengan efek pop, jawaban benar menyala dengan centang, jawaban salah bergetar dengan silang",
-  "Animasi baru di Tic Tac Toe: tanda X dan O muncul bergerak, garis kemenangan menyala, ada efek seri",
-  "Animasi flip kartu 3D di Memory Match, lengkap dengan timer dan efek kemenangan",
-  "Perbaikan bug"
+    "Edge Handle baru: kapsul tipis di sisi layar yang membuka panel Smart Edge ke arah dalam layar",
+    "Smart Edge: deretan alat per kategori yang bisa digeser ke samping",
+    "Alat baru: Reminder, To-do, Clipboard, Konversi Satuan, Color Picker, Teleprompter, dan Web Search",
+    "Quest Scan: baca soal di layar, mode 1 halaman atau menyeluruh maksimal 5 soal",
+    "Pengaturan Edge Handle lengkap: ukuran, transparansi, posisi, animasi, auto-hide, dan sensitivitas",
+    "Pilihan bahasa Indonesia dan English",
+    "Semua fitur gratis dan bisa dipakai kapan saja, tanpa rank dan tanpa iklan",
+    "Ikon fitur kembali ke gaya gambar seperti dulu",
+    "Edge Handle lebih mudah ditemukan: lebih tebal, garis tepi, tetap terlihat saat auto-hide, dan berdenyut saat aplikasi dibuka",
+    "Tombol Tunjukkan Handle di Settings dan tombol Buka Smart Edge di notifikasi",
+    "Perbaikan bug"
   ],
   "mandatory": false
 }
